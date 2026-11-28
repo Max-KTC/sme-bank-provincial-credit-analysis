@@ -8,6 +8,7 @@
 |---|---|
 | `smedbank.ipynb` | Notebook วิเคราะห์ข้อมูลและทำกราฟ |
 | `smedbank_prov_y69m10.csv` | ข้อมูลรายจังหวัด 77 จังหวัด (encoding `cp874`) |
+| `data/provinces.geojson` | ขอบเขตจังหวัด จาก [chingchai/OpenGISData-Thailand](https://github.com/chingchai/OpenGISData-Thailand) |
 | `requirements.txt` | Python packages ที่ใช้ |
 
 ## Setup
